@@ -1,13 +1,14 @@
 # Model: CA378-AOIS
-## About AutoFocus
+* ## About AutoFocus
 ### Q: About Auto Focus setting
-A: The default setting is Closed Loop Auto Focus. Although Open Loop Auto Focus can be set in the specifications, we recommend Closed Loop Auto Focus with high accuracy.
+A: The default setting is Closed Loop Auto Focus.
+Although Open Loop Auto Focus can be set in the specifications, we recommend Closed Loop Auto Focus with high accuracy.
 ### Q: How to obtain the AF driver data sheet
 A: We provide it individually by e-mail. Please contact us by email at ca-qa@centuryarks.com.
-## About Specification
+* ## About Specification
 ### Q: How to obtain CA378-AOIS product specifications (data sheet)
 A: We provide it individually by e-mail. Please contact us by email at ca-qa@centuryarks.com.
-## About Connector
+* ## About Connector
 ### Q: Pin assignment & desctiption
 A: [click here](test)
 ### Q: About the connector on the receiving side (board side) connected to the camera module
